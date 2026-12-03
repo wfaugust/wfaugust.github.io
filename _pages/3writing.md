@@ -93,7 +93,7 @@ image: 107.jpg
 [随想录（九）](https://wang-axiom.com/writings40)    
 [随想录（十）](https://wang-axiom.com/writings45)         
 [随想录（十一）](https://wang-axiom.com/random-thoughts-11)    
-[随想录（十二）]（https://wang-axiom.com/to-where-i-belong）
+[随想录（十二）](https://wang-axiom.com/to-where-i-belong)     
 [随想录（十三）](https://wang-axiom.com/random-thoughts-13/)   
 [随想录（十四）](https://wang-axiom.com/random-thoughts-14/)   
 [海鸥之歌](https://wang-axiom.com/writings37)     
