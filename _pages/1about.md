@@ -1,7 +1,7 @@
 ---
 layout: page
 title: ABOUT
-image: ./fw/IMG_6870.JPG
+image: ./fw/IMG_7100.JPG
 permalink: /about/
 ---
 
